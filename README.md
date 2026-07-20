@@ -33,11 +33,12 @@ The application allows users to:
 1. Install XAMPP.
 2. Start Apache and MySQL.
 3. Create a MySQL database named `web_task`.
-4. Create the users table in the web_task database.5. Update the database connection if needed.
+4. Create the `users` table in the `web_task` database.
+5. Update the database connection if needed.
 6. Place the project inside the `htdocs` folder.
 7. Open:
 
-```
+```text
 http://localhost/web-task/
 ```
 
